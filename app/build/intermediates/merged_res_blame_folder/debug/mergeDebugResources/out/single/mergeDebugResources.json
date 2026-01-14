@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.dicoding.storyapp-debug-44:/layout_activity_detail.xml.flat",
+        "source": "com.dicoding.storyapp-main-46:/layout/activity_detail.xml"
+    },
+    {
+        "merged": "com.dicoding.storyapp-debug-44:/layout_activity_add_story.xml.flat",
+        "source": "com.dicoding.storyapp-main-46:/layout/activity_add_story.xml"
+    },
+    {
+        "merged": "com.dicoding.storyapp-debug-44:/layout_item_story.xml.flat",
+        "source": "com.dicoding.storyapp-main-46:/layout/item_story.xml"
+    },
+    {
+        "merged": "com.dicoding.storyapp-debug-44:/layout_activity_main.xml.flat",
+        "source": "com.dicoding.storyapp-main-46:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.dicoding.storyapp-debug-44:/xml_file_paths.xml.flat",
+        "source": "com.dicoding.storyapp-main-46:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.dicoding.storyapp-debug-44:/layout_activity_register.xml.flat",
+        "source": "com.dicoding.storyapp-main-46:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.dicoding.storyapp-debug-44:/menu_menu_main.xml.flat",
+        "source": "com.dicoding.storyapp-main-46:/menu/menu_main.xml"
+    },
+    {
+        "merged": "com.dicoding.storyapp-debug-44:/layout_activity_welcome.xml.flat",
+        "source": "com.dicoding.storyapp-main-46:/layout/activity_welcome.xml"
+    },
+    {
+        "merged": "com.dicoding.storyapp-debug-44:/layout_activity_login.xml.flat",
+        "source": "com.dicoding.storyapp-main-46:/layout/activity_login.xml"
+    }
+]

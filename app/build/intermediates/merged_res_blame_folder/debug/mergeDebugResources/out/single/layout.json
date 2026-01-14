@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.dicoding.storyapp-mergeDebugResources-43:/layout/activity_register.xml",
+        "source": "com.dicoding.storyapp-main-46:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.dicoding.storyapp-mergeDebugResources-43:/layout/activity_welcome.xml",
+        "source": "com.dicoding.storyapp-main-46:/layout/activity_welcome.xml"
+    },
+    {
+        "merged": "com.dicoding.storyapp-mergeDebugResources-43:/layout/activity_add_story.xml",
+        "source": "com.dicoding.storyapp-main-46:/layout/activity_add_story.xml"
+    },
+    {
+        "merged": "com.dicoding.storyapp-mergeDebugResources-43:/layout/activity_main.xml",
+        "source": "com.dicoding.storyapp-main-46:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.dicoding.storyapp-mergeDebugResources-43:/layout/item_story.xml",
+        "source": "com.dicoding.storyapp-main-46:/layout/item_story.xml"
+    },
+    {
+        "merged": "com.dicoding.storyapp-mergeDebugResources-43:/layout/activity_detail.xml",
+        "source": "com.dicoding.storyapp-main-46:/layout/activity_detail.xml"
+    },
+    {
+        "merged": "com.dicoding.storyapp-mergeDebugResources-43:/layout/activity_login.xml",
+        "source": "com.dicoding.storyapp-main-46:/layout/activity_login.xml"
+    }
+]
